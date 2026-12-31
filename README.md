@@ -76,7 +76,7 @@ If you want to use your own HTTP Client instead of Guzzle (which is the default 
 you can require `omnipay/common` and any `php-http/client-implementation` (see [PHP Http](http://docs.php-http.org/en/latest/clients.html))
 
 ```
-composer require league/common:^3 omnipay/paypal php-http/buzz-adapter
+composer require omnipay/common:^3 omnipay/paypal php-http/buzz-adapter
 ```
 
 ## Upgrade from v2 to v3
